@@ -1,0 +1,42 @@
+{
+  "name": "@redchili/storekit-dev",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "bin": {
+    "storekit-dev": "./dist/cli.js"
+  },
+  "files": [
+    "dist/web",
+    "dist/server",
+    "dist/cli"
+  ],
+  "scripts": {
+    "build": "tsc && vite build",
+    "dev": "STOREKIT_PORT=3010 STOREKIT_WS_PORT=3020 bun run src/server/index.ts & VITE_STOREKIT_WS_PORT=3020 vite dev"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.13.7",
+    "@types/bun": "^1.2.22",
+    "commander": "^12.1.0",
+    "hono": "^4.7.10",
+    "open": "^10.1.0",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "renew-it": "^1.5.5",
+    "socket.io": "^4.8.1",
+    "socket.io-client": "^4.8.1"
+  },
+  "devDependencies": {
+    "typescript": "^5",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@tailwindcss/postcss": "^4",
+    "tailwindcss": "^4",
+    "@biomejs/biome": "2.2.0",
+    "vite": "^6.0.7",
+    "@vitejs/plugin-react": "^4.3.4",
+    "ts-node": "^10.9.2"
+  }
+}
